@@ -1,7 +1,7 @@
 # WebDev Cp1
 # Integrantes do Grupo
-Walter Henrique Pereira de Toledo-Rm:562476
-José Rafael Tejeda Mantilla-Rm:561849 
+**Walter Henrique Pereira de Toledo Rm:562476**
+**José Rafael Tejeda Mantilla Rm:561849**
 
 
 Pequena aplicação React para gestão simples de tarefas com prioridades, contagem de status e persistência em `localStorage`.
